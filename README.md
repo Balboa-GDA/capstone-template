@@ -4,6 +4,7 @@ _Change this to your studio and game names. Then change the About box too: on yo
 
 - **▶ Play our game:** https://ORG.github.io/REPO/
 - **📋 Our board:** BOARD_URL
+- **🧱 Starting your greybox?** Open [GREYBOX-START.md](GREYBOX-START.md)
 - **🎤 Our presentation deck:** _add the link here in spring_
 
 _(Your teacher fills in the first two links when the repo is made.)_
